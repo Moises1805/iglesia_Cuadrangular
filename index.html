@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iglesia Cuadrangular Jeova Jireh - San Carlos, Nicaragua</title>
+    <meta name="description" content="Iglesia Cuadrangular Jeova Jireh en San Carlos, Nicaragua. Cultos dominicales, grupos de estudio bíblico y ministerios. Únete a nuestra comunidad cristiana.">
+    <meta name="keywords" content="iglesia, cuadrangular, san carlos, nicaragua, jeova jireh, comunidad cristiana">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Iglesia Cuadrangular Jeova Jireh">
+    <meta property="og:title" content="Iglesia Cuadrangular Jeova Jireh - San Carlos">
+    <meta property="og:description" content="Descubre nuestra comunidad cristiana en San Carlos, Nicaragua.">
+    <meta property="og:url" content="https://tu-dominio.com">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_NI">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #1f2937;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Merriweather', serif;
+            color: #0f3f5c;
+        }
+
+        /* Gradientes profesionales */
+        .hero-gradient {
+            background: linear-gradient(135deg, #0f3f5c 0%, #1a5f7f 50%, #2a7d9e 100%);
+        }
+
+        .accent-gradient {
+            background: linear-gradient(135deg, #d4a574 0%, #e8b89c 100%);
+        }
+
+        /* Transiciones suaves */
+        .transition-smooth {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Cards con hover effect */
+        .card-elevated {
+            border-radius: 0.75rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            transition: box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1), transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card-elevated:hover {
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+            transform: translateY(-4px);
+        }
+
+        /* Botón flotante mejorado */
+        .floating-btn {
+            animation: float 3s ease-in-out infinite;
+            box-shadow: 0 8px 16px rgba(212, 165, 116, 0.4);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-12px); }
+        }
+
+        /* Scroll suave */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Link hover effect */
+        a {
+            position: relative;
+        }
+
+        /* Indicadores del carrusel */
+        .carousel-indicator {
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .carousel-indicator.active {
+            background-color: #d4a574;
+            transform: scale(1.2);
+        }
+
+        /* Efecto de entrada */
+        .fade-in-up {
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Mejora de contraste para accesibilidad */
+        .btn-primary {
+            background-color: #d4a574;
+            color: #0f3f5c;
+            font-weight: 600;
+            padding: 0.875rem 2rem;
+            border-radius: 0.5rem;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            background-color: #c9945f;
+            transform: translateY(-2px);
+        }
+
+        .btn-primary:focus {
+            outline: 2px solid #0f3f5c;
+            outline-offset: 2px;
+        }
+
+        /* Responsive images */
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Menu mobile smooth */
+        #mobile-menu {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+
+        #mobile-menu.active {
+            max-height: 300px;
+        }
+
+        /* Sección hero optimizada para móvil */
+        @media (max-width: 640px) {
+            h1 {
+                font-size: 1.5rem;
+                line-height: 1.3;
+                word-spacing: -0.05em;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+                line-height: 1.3;
+            }
+
+            h3 {
+                font-size: 1.125rem;
+            }
+
+            p {
+                font-size: 0.95rem;
+            }
+
+            .hero-gradient {
+                padding: 2rem 1rem !important;
+            }
+
+            section {
+                padding-top: 2rem !important;
+                padding-bottom: 2rem !important;
+            }
+
+            .card-elevated {
+                padding: 1.25rem !important;
+            }
+
+            .btn-primary {
+                padding: 0.75rem 1.5rem;
+                font-size: 0.95rem;
+            }
+
+            .text-5xl {
+                font-size: 2.5rem;
+            }
+
+            .text-6xl {
+                font-size: 3rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+                line-height: 1.2;
+            }
+
+            h2 {
+                font-size: 1.75rem;
+            }
+
+            .hero-gradient {
+                padding: 3rem 1rem;
+            }
+        }
+
+        /* Navbar sticky mejorado */
+        header {
+            background-color: rgba(15, 63, 92, 0.98);
+            backdrop-filter: blur(10px);
+        }
+
+        /* Focus visible para accesibilidad */
+        *:focus-visible {
+            outline: 2px solid #d4a574;
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Header/Navbar -->
+    <header class="sticky top-0 z-50 shadow-md">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-gradient-to-br from-d4a574 to-e8b89c rounded-full flex items-center justify-center text-white text-lg font-bold">✦</div>
+                <div class="text-lg sm:text-xl font-bold text-white hidden sm:block">Iglesia Jeova Jireh</div>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8">
+                <a href="#inicio" class="text-white hover:text-d4a574 transition-smooth text-sm font-medium">Inicio</a>
+                <a href="#acerca" class="text-white hover:text-d4a574 transition-smooth text-sm font-medium">Acerca de</a>
+                <a href="#servicios" class="text-white hover:text-d4a574 transition-smooth text-sm font-medium">Servicios</a>
+                <a href="#eventos" class="text-white hover:text-d4a574 transition-smooth text-sm font-medium">Eventos</a>
+                <a href="#contacto" class="text-white hover:text-d4a574 transition-smooth text-sm font-medium">Contacto</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden text-white focus:outline-none transition-smooth" aria-label="Abrir menú" aria-expanded="false">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden bg-blue-900 shadow-lg">
+            <div class="max-w-7xl mx-auto px-4 py-4 space-y-1">
+                <a href="#inicio" class="block px-4 py-3 text-white hover:bg-blue-800 rounded transition-smooth">Inicio</a>
+                <a href="#acerca" class="block px-4 py-3 text-white hover:bg-blue-800 rounded transition-smooth">Acerca de</a>
+                <a href="#servicios" class="block px-4 py-3 text-white hover:bg-blue-800 rounded transition-smooth">Servicios</a>
+                <a href="#eventos" class="block px-4 py-3 text-white hover:bg-blue-800 rounded transition-smooth">Eventos</a>
+                <a href="#contacto" class="block px-4 py-3 text-white hover:bg-blue-800 rounded transition-smooth">Contacto</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-gradient text-white py-12 sm:py-24 md:py-32 relative overflow-hidden">
+        <div class="absolute inset-0 bg-black bg-opacity-10"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center" data-aos="fade-up">
+                <h1 class="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 sm:mb-6 leading-tight">
+                    Iglesia Cuadrangular Jeova Jireh
+                </h1>
+                <p class="text-base sm:text-lg md:text-xl lg:text-2xl mb-6 sm:mb-8 text-blue-100 max-w-3xl mx-auto font-light">
+                    "Jesucristo es el mismo ayer, y hoy, y por los siglos." — Hebreos 13:8
+                </p>
+                <a href="#contacto" class="inline-block btn-primary text-base sm:text-lg shadow-lg hover:shadow-xl">
+                    Únete a nosotros
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Acerca de Section -->
+    <section id="acerca" class="py-12 sm:py-20 md:py-28 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8 sm:mb-12" data-aos="fade-up">
+                <h2 class="text-2xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6">Acerca de Nuestra Iglesia</h2>
+                <div class="w-16 h-1 bg-gradient-to-r from-d4a574 to-e8b89c mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+                <div data-aos="fade-right">
+                    <p class="text-base md:text-lg leading-relaxed text-gray-700 mb-4 md:mb-6">
+                        La Iglesia Cuadrangular Jeova Jireh es un espacio de fe donde nos reunimos en comunidad para adorar, aprender y crecer espiritualmente. Somos una iglesia abierta a todos, ofreciendo enseñanzas bíblicas profundas, adoración auténtica y apoyo fraternal.
+                    </p>
+                    <p class="text-base md:text-lg leading-relaxed text-gray-700 mb-4 md:mb-6">
+                        Nuestro compromiso es ser un refugio espiritual para quienes buscan un encuentro genuino con Dios y una comunidad que se ama mutuamente.
+                    </p>
+                    <p class="text-base md:text-lg italic text-gray-600">
+                        "Jehová guardará tu salida y tu entrada desde ahora y para siempre." — Salmo 121:8
+                    </p>
+                </div>
+
+                <div data-aos="fade-left">
+                    <img src="https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Iglesia con luz natural" class="rounded-xl shadow-lg card-elevated w-full h-64 sm:h-80 md:h-96 object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section id="servicios" class="py-12 sm:py-20 md:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8 sm:mb-16" data-aos="fade-up">
+                <h2 class="text-2xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6">Nuestros Servicios</h2>
+                <div class="w-16 h-1 bg-gradient-to-r from-d4a574 to-e8b89c mx-auto"></div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 md:gap-8">
+                <!-- Service Card 1 -->
+                <div class="card-elevated p-6 sm:p-8 bg-gray-50 text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-4xl sm:text-5xl mb-4 sm:mb-6">⛪</div>
+                    <h3 class="text-lg sm:text-xl font-bold mb-3 sm:mb-4 text-gray-900">Cultos Dominicales</h3>
+                    <p class="text-sm sm:text-base text-gray-600 mb-3 sm:mb-4">Cada domingo a las 10:00 AM</p>
+                    <p class="text-sm sm:text-base text-gray-700">Una experiencia de adoración auténtica y enseñanza bíblica que transforma vidas.</p>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="card-elevated p-6 sm:p-8 bg-gray-50 text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-4xl sm:text-5xl mb-4 sm:mb-6">📖</div>
+                    <h3 class="text-lg sm:text-xl font-bold mb-3 sm:mb-4 text-gray-900">Grupos de Estudio</h3>
+                    <p class="text-sm sm:text-base text-gray-600 mb-3 sm:mb-4">Miércoles a las 6:00 PM</p>
+                    <p class="text-sm sm:text-base text-gray-700">Profundiza en la Palabra de Dios con nuestros grupos de discipulado.</p>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="card-elevated p-6 sm:p-8 bg-gray-50 text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-4xl sm:text-5xl mb-4 sm:mb-6">👥</div>
+                    <h3 class="text-lg sm:text-xl font-bold mb-3 sm:mb-4 text-gray-900">Ministerios Juveniles</h3>
+                    <p class="text-sm sm:text-base text-gray-600 mb-3 sm:mb-4">Actividades continuas</p>
+                    <p class="text-sm sm:text-base text-gray-700">Espacios seguros donde los jóvenes crecen en fe y se apoyan mutuamente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Eventos Section -->
+    <section id="eventos" class="py-12 sm:py-20 md:py-28 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8 sm:mb-16" data-aos="fade-up">
+                <h2 class="text-2xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6">Próximos Eventos</h2>
+                <div class="w-16 h-1 bg-gradient-to-r from-d4a574 to-e8b89c mx-auto"></div>
+            </div>
+
+            <div class="relative rounded-xl overflow-hidden shadow-lg card-elevated">
+                <!-- Carousel Container -->
+                <div id="carousel" class="relative h-56 sm:h-72 md:h-96 lg:h-[500px] overflow-hidden">
+                    <!-- Slide 1 -->
+                    <div class="carousel-slide absolute w-full h-full transition-opacity duration-500 opacity-100" data-index="0">
+                        <img src="https://images.pexels.com/photos/1179532/pexels-photo-1179532.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Evento 1" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-4 sm:p-6 text-white">
+                            <p class="text-lg sm:text-xl md:text-2xl font-bold">Conferencia de Fe</p>
+                            <p class="text-xs sm:text-sm md:text-base text-gray-200 mt-1">15 de Octubre • 6:00 PM</p>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="carousel-slide absolute w-full h-full transition-opacity duration-500 opacity-0" data-index="1">
+                        <img src="https://images.pexels.com/photos/2609517/pexels-photo-2609517.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Evento 2" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-4 sm:p-6 text-white">
+                            <p class="text-lg sm:text-xl md:text-2xl font-bold">Retiro Espiritual</p>
+                            <p class="text-xs sm:text-sm md:text-base text-gray-200 mt-1">22 de Octubre • Fin de semana</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <button id="prev-btn" class="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 z-10 bg-white bg-opacity-80 hover:bg-opacity-100 text-gray-900 p-2 sm:p-3 rounded-full transition-smooth shadow-lg" aria-label="Evento anterior">
+                    <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                    </svg>
+                </button>
+
+                <button id="next-btn" class="absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 z-10 bg-white bg-opacity-80 hover:bg-opacity-100 text-gray-900 p-2 sm:p-3 rounded-full transition-smooth shadow-lg" aria-label="Próximo evento">
+                    <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </button>
+
+                <!-- Indicators -->
+                <div class="absolute bottom-6 left-1/2 -translate-x-1/2 z-10 flex space-x-3">
+                    <button class="carousel-indicator active w-3 h-3 rounded-full bg-white transition-smooth" data-index="0" aria-label="Evento 1"></button>
+                    <button class="carousel-indicator w-3 h-3 rounded-full bg-white bg-opacity-50 transition-smooth" data-index="1" aria-label="Evento 2"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="py-12 sm:py-20 md:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8 sm:mb-16" data-aos="fade-up">
+                <h2 class="text-2xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6">Contáctanos</h2>
+                <div class="w-16 h-1 bg-gradient-to-r from-d4a574 to-e8b89c mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 md:gap-12">
+                <!-- Información de contacto -->
+                <div data-aos="slide-right" class="space-y-6 md:space-y-8">
+                    <div>
+                        <h3 class="text-base sm:text-lg font-bold text-gray-900 mb-2 flex items-center space-x-2">
+                            <span>📍</span>
+                            <span>Ubicación</span>
+                        </h3>
+                        <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+                            Municipio de San Carlos, De la Escuela Madre María Teresa de Calcuta 1km al oeste, Las Pinturas
+                        </p>
+                        <a href="https://maps.google.com/maps?q=Municipio+de+San+Carlos,+Las+Pinturas,+Nicaragua" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 btn-primary text-xs sm:text-sm">
+                            Ver en Google Maps
+                        </a>
+                    </div>
+
+                    <div>
+                        <h3 class="text-base sm:text-lg font-bold text-gray-900 mb-2 flex items-center space-x-2">
+                            <span>⏰</span>
+                            <span>Horarios</span>
+                        </h3>
+                        <ul class="space-y-2 text-sm sm:text-base text-gray-700">
+                            <li><strong>Culto Principal:</strong> Domingos 10:00 AM</li>
+                            <li><strong>Grupos de Estudio:</strong> Miércoles 6:00 PM</li>
+                            <li><strong>Ministerios Juveniles:</strong> Varias actividades</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Mapa y versículo -->
+                <div data-aos="slide-left">
+                    <div class="relative rounded-xl overflow-hidden shadow-lg card-elevated h-64 sm:h-80 md:h-96">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3904.724668213289!2d-86.28751932628751!3d11.854536088386327!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f76a7dadb4b512f%3A0xa096f37c96adef84!2sLas%20Pinturas!5e0!3m2!1ses-419!2sni!4v1765247360914" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación de la iglesia"></iframe>
+                    </div>
+
+                    <div class="mt-6 md:mt-8 bg-blue-50 p-4 sm:p-6 rounded-xl border-l-4 border-d4a574">
+                        <p class="text-sm sm:text-base text-gray-700 italic text-center leading-relaxed">
+                            "Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna."
+                        </p>
+                        <p class="text-xs sm:text-sm text-gray-600 text-center mt-3 font-semibold">— Juan 3:16</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="hero-gradient text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-gray-100">&copy; 2025 Iglesia Cuadrangular Jeova Jireh. Todos los derechos reservados.</p>
+            <p class="text-sm text-gray-300 mt-2">San Carlos, Las Pinturas • Nicaragua</p>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <a href="#contacto" class="fixed bottom-6 right-6 floating-btn bg-d4a574 text-0f3f5c p-4 rounded-full font-bold text-lg shadow-lg hover:bg-c9945f transition-smooth z-40" aria-label="Ir a contacto">
+        📖
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            menuBtn.setAttribute('aria-expanded', mobileMenu.classList.contains('active'));
+        });
+
+        // Close mobile menu when a link is clicked
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                menuBtn.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        // Carousel functionality
+        const carousel = document.getElementById('carousel');
+        const slides = document.querySelectorAll('.carousel-slide');
+        const indicators = document.querySelectorAll('.carousel-indicator');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+        let currentIndex = 0;
+
+        function updateCarousel(index) {
+            slides.forEach(slide => {
+                slide.classList.remove('opacity-100');
+                slide.classList.add('opacity-0');
+            });
+
+            indicators.forEach(indicator => {
+                indicator.classList.remove('active', 'opacity-100');
+                indicator.classList.add('opacity-50');
+            });
+
+            slides[index].classList.remove('opacity-0');
+            slides[index].classList.add('opacity-100');
+            indicators[index].classList.add('active', 'opacity-100');
+            indicators[index].classList.remove('opacity-50');
+        }
+
+        prevBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+            updateCarousel(currentIndex);
+        });
+
+        nextBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex + 1) % slides.length;
+            updateCarousel(currentIndex);
+        });
+
+        indicators.forEach((indicator, index) => {
+            indicator.addEventListener('click', () => {
+                currentIndex = index;
+                updateCarousel(currentIndex);
+            });
+        });
+
+        // Auto-advance carousel every 6 seconds
+        setInterval(() => {
+            currentIndex = (currentIndex + 1) % slides.length;
+            updateCarousel(currentIndex);
+        }, 6000);
+    </script>
+</body>
+</html>
